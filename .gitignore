@@ -1,0 +1,18 @@
+# Vivado generated folders (re-created by Vivado, the .sim folder alone is ~2 GB)
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+.Xil/
+*.jou
+*.log
+*.str
+*.backup.jou
+*.backup.log
+webtalk*
+
+# report build by-products
+report/build/__pycache__/
+report/build/diagrams/*.html
